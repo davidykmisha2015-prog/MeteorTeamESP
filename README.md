@@ -20,4 +20,4 @@ Adds the `TeamESP` (`team-esp`) module in the **Render** category to highlight t
 
 ## Preview
 
-![Preview](preview.png)
+![Preview](Preview.png)
