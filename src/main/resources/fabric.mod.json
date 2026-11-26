@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "team-esp",
+  "version": "${version}",
+  "name": "MeteorTeamESP",
+  "description": "Highlights teammates through walls and prevents friendly fire.",
+  "authors": [
+    "JustADux"
+  ],
+  "icon": "assets/team-esp/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "meteor": [
+      "com.justadux.addon.TeamESPAddon"
+    ]
+  },
+  "custom": {
+    "meteor-client:color": "0,255,0",
+    "modmenu": {
+      "parent": {
+        "id": "meteor-client"
+      }
+    }
+  },
+  "depends": {
+    "java": ">=${jdk_version}",
+    "minecraft": "${minecraft_version}",
+    "meteor-client": "*",
+    "fabric-language-kotlin": "*"
+  }
+}
